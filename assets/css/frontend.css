@@ -1,0 +1,660 @@
+/**
+ * WP Bangla Radar Frontend Styles
+ * Main stylesheet for shortcodes and charts
+ */
+
+/* Base styles */
+.wpbr-container {
+    margin: 20px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    line-height: 1.6;
+}
+
+.wpbr-card {
+    background: #ffffff;
+    border: 1px solid #e1e5e9;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.wpbr-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Header styles */
+.wpbr-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f1;
+}
+
+.wpbr-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.wpbr-title-icon {
+    font-size: 24px;
+}
+
+.wpbr-meta {
+    font-size: 12px;
+    color: #666;
+    text-align: right;
+}
+
+.wpbr-last-updated {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.wpbr-source {
+    font-weight: 500;
+    color: #0073aa;
+}
+
+/* Data display styles */
+.wpbr-data-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.wpbr-data-item {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.wpbr-data-item:hover {
+    background: #e9ecef;
+}
+
+.wpbr-data-label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.wpbr-data-value {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    display: block;
+}
+
+.wpbr-currency {
+    font-size: 12px;
+    color: #888;
+    font-weight: normal;
+}
+
+/* Table styles for complex data */
+.wpbr-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background: #fff;
+}
+
+.wpbr-table th,
+.wpbr-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e1e5e9;
+}
+
+.wpbr-table th {
+    background: #f8f9fa;
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+.wpbr-table td {
+    color: #555;
+    font-size: 14px;
+}
+
+.wpbr-table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+.wpbr-table .wpbr-number {
+    text-align: right;
+    font-family: "Monaco", "Menlo", "Ubuntu Mono", monospace;
+    font-weight: 500;
+}
+
+/* Chart container styles */
+.wpbr-chart-container {
+    position: relative;
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.wpbr-chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e1e5e9;
+}
+
+.wpbr-chart-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.wpbr-chart-controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.wpbr-control-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.wpbr-control-label {
+    font-size: 12px;
+    color: #666;
+    font-weight: 500;
+}
+
+.wpbr-time-range,
+.wpbr-indicators {
+    padding: 4px 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 12px;
+    background: #fff;
+    color: #333;
+}
+
+.wpbr-time-range:focus,
+.wpbr-indicators:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.2);
+}
+
+.wpbr-chart-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.wpbr-chart-btn {
+    padding: 4px 8px;
+    font-size: 11px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    background: #fff;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.wpbr-chart-btn:hover {
+    background: #f0f0f1;
+    border-color: #ccc;
+}
+
+.wpbr-chart-btn:active {
+    background: #e0e0e1;
+}
+
+.wpbr-chart-wrapper {
+    position: relative;
+    padding: 20px;
+    min-height: 300px;
+}
+
+.wpbr-chart-canvas {
+    max-width: 100%;
+    height: auto !important;
+}
+
+/* Loading states */
+.wpbr-chart-loading {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.wpbr-loading-spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #0073aa;
+    border-radius: 50%;
+    animation: wpbr-spin 1s linear infinite;
+}
+
+@keyframes wpbr-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.wpbr-loading-text {
+    color: #666;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Error states */
+.wpbr-error {
+    background: #fef2f2;
+    color: #dc2626;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #fecaca;
+    text-align: center;
+}
+
+.wpbr-chart-error {
+    text-align: center;
+    padding: 40px 20px;
+    color: #666;
+}
+
+.wpbr-error-icon {
+    font-size: 48px;
+    color: #dc2626;
+    margin-bottom: 15px;
+}
+
+.wpbr-error-message {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.wpbr-retry-button {
+    padding: 10px 20px;
+    background: #0073aa;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+.wpbr-retry-button:hover {
+    background: #005a87;
+}
+
+/* Empty states */
+.wpbr-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: #666;
+}
+
+.wpbr-empty-icon {
+    font-size: 48px;
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+.wpbr-empty-message {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Fullscreen chart styles */
+.wpbr-chart-fullscreen {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999999;
+    background: #fff;
+    margin: 0 !important;
+    border-radius: 0;
+}
+
+.wpbr-fullscreen-active {
+    overflow: hidden;
+}
+
+.wpbr-chart-fullscreen .wpbr-chart-wrapper {
+    height: calc(100vh - 80px);
+    padding: 20px;
+}
+
+.wpbr-chart-fullscreen .wpbr-chart-canvas {
+    height: 100% !important;
+}
+
+/* Language-specific styles */
+.wpbr-container[dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+}
+
+.wpbr-container[dir="rtl"] .wpbr-header {
+    flex-direction: row-reverse;
+}
+
+.wpbr-container[dir="rtl"] .wpbr-meta {
+    text-align: left;
+}
+
+/* Stock-specific styles */
+.wpbr-stock-index {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.wpbr-index-name {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 10px;
+}
+
+.wpbr-index-value {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.wpbr-stock-list {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.wpbr-stock-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.wpbr-stock-item:last-child {
+    border-bottom: none;
+}
+
+.wpbr-stock-symbol {
+    font-weight: 600;
+    color: #333;
+}
+
+.wpbr-stock-price {
+    font-family: "Monaco", "Menlo", "Ubuntu Mono", monospace;
+    font-weight: 500;
+}
+
+.wpbr-stock-change {
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-weight: 500;
+}
+
+.wpbr-change-positive {
+    background: #d4edda;
+    color: #155724;
+}
+
+.wpbr-change-negative {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Attribution styles */
+.wpbr-attribution {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e1e5e9;
+    text-align: right;
+    font-size: 11px;
+    color: #666;
+}
+
+.wpbr-attribution a {
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.wpbr-attribution a:hover {
+    text-decoration: underline;
+}
+
+/* Language toggle */
+.wpbr-language-toggle {
+    display: inline-flex;
+    background: #f0f0f1;
+    border-radius: 4px;
+    padding: 2px;
+    font-size: 11px;
+}
+
+.wpbr-lang-btn {
+    padding: 4px 8px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 0.2s ease;
+}
+
+.wpbr-lang-btn.active {
+    background: #0073aa;
+    color: #fff;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .wpbr-container {
+        margin: 10px 0;
+    }
+    
+    .wpbr-card {
+        padding: 15px;
+        border-radius: 6px;
+    }
+    
+    .wpbr-header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    
+    .wpbr-meta {
+        text-align: center;
+    }
+    
+    .wpbr-data-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 10px;
+    }
+    
+    .wpbr-chart-header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .wpbr-chart-controls {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .wpbr-control-group {
+        flex-direction: column;
+        gap: 4px;
+        text-align: center;
+    }
+    
+    .wpbr-table {
+        font-size: 12px;
+    }
+    
+    .wpbr-table th,
+    .wpbr-table td {
+        padding: 8px 10px;
+    }
+    
+    .wpbr-stock-index {
+        padding: 20px;
+    }
+    
+    .wpbr-index-value {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .wpbr-data-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .wpbr-chart-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .wpbr-control-group {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    
+    .wpbr-time-range,
+    .wpbr-indicators {
+        flex: 1;
+        min-width: 0;
+    }
+    
+    .wpbr-table-responsive {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .wpbr-stock-item {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+}
+
+/* Print styles */
+@media print {
+    .wpbr-chart-controls,
+    .wpbr-chart-actions {
+        display: none !important;
+    }
+    
+    .wpbr-chart-container {
+        break-inside: avoid;
+    }
+    
+    .wpbr-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .wpbr-card {
+        border-width: 2px;
+    }
+    
+    .wpbr-data-item {
+        border: 1px solid #333;
+    }
+    
+    .wpbr-chart-btn {
+        border-width: 2px;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .wpbr-card,
+    .wpbr-data-item,
+    .wpbr-chart-btn {
+        transition: none;
+    }
+    
+    .wpbr-loading-spinner {
+        animation: none;
+        border: 3px solid #0073aa;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .wpbr-card {
+        background: #1a1a1a;
+        border-color: #333;
+        color: #fff;
+    }
+    
+    .wpbr-title {
+        color: #fff;
+    }
+    
+    .wpbr-data-item {
+        background: #2a2a2a;
+        color: #fff;
+    }
+    
+    .wpbr-data-item:hover {
+        background: #3a3a3a;
+    }
+    
+    .wpbr-table th {
+        background: #2a2a2a;
+        color: #fff;
+    }
+    
+    .wpbr-table td {
+        color: #ddd;
+    }
+    
+    .wpbr-chart-header {
+        background: #2a2a2a;
+        border-color: #333;
+    }
+    
+    .wpbr-chart-title {
+        color: #fff;
+    }
+}

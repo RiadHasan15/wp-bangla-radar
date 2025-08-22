@@ -1,0 +1,489 @@
+# WP Bangla Radar Translation Template
+# Copyright (C) 2025 WP Bangla Radar Team
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Bangla Radar 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-bangla-radar\n"
+"POT-Creation-Date: 2025-08-22 12:00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: wp-bangla-radar.php:35
+msgid "Every 10 minutes"
+msgstr ""
+
+#: includes/class-wp-bangla-radar.php:45
+msgid "Data not available"
+msgstr ""
+
+#: includes/class-wp-bangla-radar.php:48
+msgid "Failed to load chart data"
+msgstr ""
+
+#: includes/class-wp-bangla-radar.php:51
+msgid "Module is not enabled"
+msgstr ""
+
+#: admin/class-admin-page.php:25
+msgid "WP Bangla Radar Settings"
+msgstr ""
+
+#: admin/class-admin-page.php:26
+msgid "WP Bangla Radar"
+msgstr ""
+
+#: admin/class-admin-page.php:55
+msgid "Enabled Modules"
+msgstr ""
+
+#: admin/class-admin-page.php:61
+msgid "Gold Prices (BAJUS)"
+msgstr ""
+
+#: admin/class-admin-page.php:62
+msgid "Silver Prices (BAJUS)"
+msgstr ""
+
+#: admin/class-admin-page.php:63
+msgid "Cross Currency Rates (BB)"
+msgstr ""
+
+#: admin/class-admin-page.php:64
+msgid "Remittance Rates (Sonali)"
+msgstr ""
+
+#: admin/class-admin-page.php:65
+msgid "Stock Market (DSE)"
+msgstr ""
+
+#: admin/class-admin-page.php:73
+msgid "Test"
+msgstr ""
+
+#: admin/class-admin-page.php:77
+msgid "Only enabled modules will load and consume resources. Disabled modules will not run any background processes."
+msgstr ""
+
+#: admin/class-admin-page.php:82
+msgid "Default Language"
+msgstr ""
+
+#: admin/class-admin-page.php:85
+msgid "English"
+msgstr ""
+
+#: admin/class-admin-page.php:86
+msgid "Bangla"
+msgstr ""
+
+#: admin/class-admin-page.php:92
+msgid "Cache Duration"
+msgstr ""
+
+#: admin/class-admin-page.php:95
+msgid "Cache duration in seconds (60-3600). Default: 600 (10 minutes)"
+msgstr ""
+
+#: admin/class-admin-page.php:100
+msgid "Show Attribution"
+msgstr ""
+
+#: admin/class-admin-page.php:104
+msgid "Show data source attribution"
+msgstr ""
+
+#: admin/class-admin-page.php:110
+msgid "Default Chart Range"
+msgstr ""
+
+#: admin/class-admin-page.php:116
+msgid "1 Day"
+msgstr ""
+
+#: admin/class-admin-page.php:117
+msgid "7 Days"
+msgstr ""
+
+#: admin/class-admin-page.php:118
+msgid "1 Month"
+msgstr ""
+
+#: admin/class-admin-page.php:119
+msgid "3 Months"
+msgstr ""
+
+#: admin/class-admin-page.php:120
+msgid "6 Months"
+msgstr ""
+
+#: admin/class-admin-page.php:121
+msgid "1 Year"
+msgstr ""
+
+#: admin/class-admin-page.php:134
+msgid "Cache Statistics"
+msgstr ""
+
+#: admin/class-admin-page.php:135
+#, php-format
+msgid "Total Transients: %d"
+msgstr ""
+
+#: admin/class-admin-page.php:136
+#, php-format
+msgid "Active Transients: %d"
+msgstr ""
+
+#: admin/class-admin-page.php:137
+#, php-format
+msgid "Expired Transients: %d"
+msgstr ""
+
+#: admin/class-admin-page.php:138
+msgid "Clear All Cache"
+msgstr ""
+
+#: admin/class-admin-page.php:142
+msgid "Available Shortcodes"
+msgstr ""
+
+#: admin/class-admin-page.php:144
+msgid "Gold prices"
+msgstr ""
+
+#: admin/class-admin-page.php:145
+msgid "Silver prices"
+msgstr ""
+
+#: admin/class-admin-page.php:146
+msgid "Exchange rates"
+msgstr ""
+
+#: admin/class-admin-page.php:147
+msgid "Remittance rates"
+msgstr ""
+
+#: admin/class-admin-page.php:148
+msgid "Stock market data"
+msgstr ""
+
+#: admin/class-admin-page.php:151
+msgid "Chart Parameters"
+msgstr ""
+
+#: admin/class-admin-page.php:153
+msgid "Show chart"
+msgstr ""
+
+#: admin/class-admin-page.php:154
+msgid "Chart height"
+msgstr ""
+
+#: admin/class-admin-page.php:155
+msgid "Technical indicators"
+msgstr ""
+
+#: admin/class-admin-page.php:156
+msgid "Time range"
+msgstr ""
+
+#: admin/class-admin-page.php:160
+msgid "Technical Indicators"
+msgstr ""
+
+#: admin/class-admin-page.php:162
+msgid "Simple Moving Average"
+msgstr ""
+
+#: admin/class-admin-page.php:163
+msgid "Exponential Moving Average"
+msgstr ""
+
+#: admin/class-admin-page.php:164
+msgid "Relative Strength Index"
+msgstr ""
+
+#: admin/class-admin-page.php:165
+msgid "MACD Indicator"
+msgstr ""
+
+#: admin/class-admin-page.php:166
+msgid "Bollinger Bands"
+msgstr ""
+
+#: admin/class-admin-page.php:175
+msgid "Insufficient permissions"
+msgstr ""
+
+#: admin/class-admin-page.php:186
+#, php-format
+msgid "Module %s %s"
+msgstr ""
+
+#: admin/class-admin-page.php:194
+msgid "Cache cleared successfully"
+msgstr ""
+
+#: admin/class-admin-page.php:207
+#, php-format
+msgid "Module %s is working correctly"
+msgstr ""
+
+#: admin/class-admin-page.php:212
+#, php-format
+msgid "Module %s failed to fetch data"
+msgstr ""
+
+#: admin/class-admin-page.php:216
+#, php-format
+msgid "Module %s is not enabled"
+msgstr ""
+
+#: modules/class-gold-module.php:85
+msgid "Gold Prices"
+msgstr ""
+
+#: modules/class-gold-module.php:86
+msgid "সোনার দাম"
+msgstr ""
+
+#: modules/class-gold-module.php:98
+#, php-format
+msgid "%s Carat"
+msgstr ""
+
+#: modules/class-gold-module.php:98
+#, php-format
+msgid "%s ক্যারেট"
+msgstr ""
+
+#: modules/class-silver-module.php:85
+msgid "Silver Prices"
+msgstr ""
+
+#: modules/class-silver-module.php:85
+msgid "রুপার দাম"
+msgstr ""
+
+#: modules/class-silver-module.php:96
+msgid "Per Gram"
+msgstr ""
+
+#: modules/class-silver-module.php:96
+msgid "প্রতি গ্রাম"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:102
+msgid "Exchange Rates"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:102
+msgid "বিনিময় হার"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:128
+msgid "US Dollar"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:128
+msgid "মার্কিন ডলার"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:129
+msgid "Euro"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:129
+msgid "ইউরো"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:130
+msgid "British Pound"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:130
+msgid "ব্রিটিশ পাউন্ড"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:131
+msgid "Japanese Yen"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:131
+msgid "জাপানি ইয়েন"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:132
+msgid "Canadian Dollar"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:132
+msgid "কানাডিয়ান ডলার"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:133
+msgid "Australian Dollar"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:133
+msgid "অস্ট্রেলিয়ান ডলার"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:134
+msgid "Singapore Dollar"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:134
+msgid "সিঙ্গাপুর ডলার"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:135
+msgid "Indian Rupee"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:135
+msgid "ভারতীয় রুপি"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:136
+msgid "Pakistani Rupee"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:136
+msgid "পাকিস্তানি রুপি"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:137
+msgid "Sri Lankan Rupee"
+msgstr ""
+
+#: modules/class-cross-rates-module.php:137
+msgid "শ্রীলঙ্কান রুপি"
+msgstr ""
+
+#: modules/class-remittance-module.php:85
+msgid "Remittance Rates"
+msgstr ""
+
+#: modules/class-remittance-module.php:85
+msgid "রেমিট্যান্স হার"
+msgstr ""
+
+#: modules/class-stock-module.php:122
+msgid "Stock Market"
+msgstr ""
+
+#: modules/class-stock-module.php:122
+msgid "শেয়ার বাজার"
+msgstr ""
+
+#: modules/class-stock-module.php:124
+msgid "Dhaka Stock Exchange"
+msgstr ""
+
+#: modules/class-stock-module.php:124
+msgid "ঢাকা স্টক এক্সচেঞ্জ"
+msgstr ""
+
+#: modules/class-stock-module.php:142
+msgid "Top Gainers"
+msgstr ""
+
+#: modules/class-stock-module.php:142
+msgid "শীর্ষ লাভবান"
+msgstr ""
+
+#: modules/class-stock-module.php:147
+msgid "Top Losers"
+msgstr ""
+
+#: modules/class-stock-module.php:147
+msgid "শীর্ষ ক্ষতিগ্রস্ত"
+msgstr ""
+
+#: templates/shortcode-template.php:15
+msgid "Data temporarily unavailable"
+msgstr ""
+
+#: templates/shortcode-template.php:15
+msgid "তথ্য সাময়িকভাবে পাওয়া যাচ্ছে না"
+msgstr ""
+
+#: templates/shortcode-template.php:65
+msgid "Chart"
+msgstr ""
+
+#: templates/shortcode-template.php:65
+msgid "চার্ট"
+msgstr ""
+
+#: templates/shortcode-template.php:70
+msgid "Time Range"
+msgstr ""
+
+#: templates/shortcode-template.php:70
+msgid "সময়সীমা"
+msgstr ""
+
+#: templates/shortcode-template.php:81
+msgid "Indicators"
+msgstr ""
+
+#: templates/shortcode-template.php:81
+msgid "নির্দেশক"
+msgstr ""
+
+#: templates/shortcode-template.php:93
+msgid "Refresh"
+msgstr ""
+
+#: templates/shortcode-template.php:93
+msgid "রিফ্রেশ"
+msgstr ""
+
+#: templates/shortcode-template.php:94
+msgid "Fullscreen"
+msgstr ""
+
+#: templates/shortcode-template.php:94
+msgid "পূর্ণ পর্দা"
+msgstr ""
+
+#: templates/shortcode-template.php:103
+msgid "Loading chart data..."
+msgstr ""
+
+#: templates/shortcode-template.php:103
+msgid "চার্ট ডেটা লোড হচ্ছে..."
+msgstr ""
+
+#: templates/shortcode-template.php:114
+msgid "Last updated"
+msgstr ""
+
+#: templates/shortcode-template.php:114
+msgid "সর্বশেষ আপডেট"
+msgstr ""
+
+#: templates/shortcode-template.php:116
+msgid "Source"
+msgstr ""
+
+#: templates/shortcode-template.php:116
+msgid "সূত্র"
+msgstr ""
+
+#: templates/chart-template.php:30
+msgid "No data available for the selected time range"
+msgstr ""
+
+#: templates/chart-template.php:30
+msgid "নির্বাচিত সময়ের জন্য কোন ডেটা পাওয়া যায়নি"
+msgstr ""
