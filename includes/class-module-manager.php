@@ -24,12 +24,24 @@ class WPBR_Module_Manager {
     }
     
     private function load_module($module) {
-        $module_file = WPBR_PLUGIN_DIR . "modules/class-{$module}-module.php";
+        // Handle different filename patterns
+        $possible_files = array(
+            WPBR_PLUGIN_DIR . "modules/class-{$module}-module.php",
+            WPBR_PLUGIN_DIR . "modules/class-" . str_replace('_', '-', $module) . "-module.php"
+        );
+        
+        $module_file = null;
+        foreach ($possible_files as $file) {
+            if (file_exists($file)) {
+                $module_file = $file;
+                break;
+            }
+        }
         
         error_log("WPBR Debug: Attempting to load module: {$module}");
         error_log("WPBR Debug: Module file path: {$module_file}");
         
-        if (file_exists($module_file)) {
+        if ($module_file && file_exists($module_file)) {
             error_log("WPBR Debug: Module file exists");
             require_once $module_file;
             
@@ -48,7 +60,7 @@ class WPBR_Module_Manager {
                 error_log("WPBR Debug: Class {$class_name} does not exist");
             }
         } else {
-            error_log("WPBR Debug: Module file does not exist: {$module_file}");
+            error_log("WPBR Debug: Module file does not exist: " . implode(', ', $possible_files));
         }
     }
     

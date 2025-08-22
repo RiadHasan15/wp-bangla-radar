@@ -40,7 +40,7 @@ $config = array_merge($default_config, $config);
             <?php echo $language === 'bn' ? 'চার্ট' : __('Chart', 'wp-bangla-radar'); ?>
         </h3>
         
-        <div class="wpbr-chart-controls" style="display: none;">
+        <div class="wpbr-chart-controls">
             <div class="wpbr-control-group">
                 <label class="wpbr-control-label">
                     <?php echo $language === 'bn' ? 'সময়সীমা' : __('Time Range', 'wp-bangla-radar'); ?>:
@@ -95,7 +95,7 @@ $config = array_merge($default_config, $config);
         </div>
         
         <?php if (empty($data) || (isset($data['datasets']) && empty($data['datasets']))): ?>
-        <div class="wpbr-chart-empty" style="display: none;">
+        <div class="wpbr-chart-empty">
             <div class="wpbr-empty-icon">📈</div>
             <div class="wpbr-empty-message">
                 <?php echo $language === 'bn' ? 'নির্বাচিত সময়ের জন্য কোন ডেটা পাওয়া যায়নি' : __('No data available for the selected time range', 'wp-bangla-radar'); ?>

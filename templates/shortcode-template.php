@@ -17,18 +17,20 @@ if (!isset($module) || !isset($atts) || !isset($module_manager)) {
 
 // Check if module is enabled
 if (!$module_manager->is_module_enabled($module)) {
-    return '<div class="wpbr-error">' . 
-           ($language === 'bn' ? 'মডিউল সক্রিয় নয়' : __('Module is not enabled', 'wp-bangla-radar')) . 
-           '</div>';
+    echo '<div class="wpbr-error">' . 
+         ($language === 'bn' ? 'মডিউল সক্রিয় নয়' : __('Module is not enabled', 'wp-bangla-radar')) . 
+         '</div>';
+    return;
 }
 
 // Get module data using the passed module manager instance
 $display_data = $module_manager->get_module_display_data($module, $atts);
 
 if (!$display_data) {
-    return '<div class="wpbr-error">' . 
-           ($language === 'bn' ? 'তথ্য সাময়িকভাবে পাওয়া যাচ্ছে না' : __('Data temporarily unavailable', 'wp-bangla-radar')) . 
-           '</div>';
+    echo '<div class="wpbr-error">' . 
+         ($language === 'bn' ? 'তথ্য সাময়িকভাবে পাওয়া যাচ্ছে না' : __('Data temporarily unavailable', 'wp-bangla-radar')) . 
+         '</div>';
+    return;
 }
 
 // Settings and language are now passed from render_shortcode method

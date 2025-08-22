@@ -43,6 +43,8 @@
         },
         
         createChart: function(chartId, module, config) {
+            console.log('WPBR: Creating chart for', chartId, 'module:', module);
+            
             const canvas = document.getElementById(chartId);
             if (!canvas) {
                 console.error('Chart canvas not found:', chartId);
@@ -53,9 +55,12 @@
             const defaultConfig = this.getDefaultChartConfig(module);
             const mergedConfig = this.mergeConfigs(defaultConfig, config);
             
+            console.log('WPBR: Chart config:', mergedConfig);
+            
             // Load chart data
             this.loadChartData(module, mergedConfig.range, mergedConfig.indicators)
                 .then(data => {
+                    console.log('WPBR: Chart data loaded:', data);
                     const chartConfig = this.buildChartConfig(data, mergedConfig);
                     this.charts[chartId] = new Chart(ctx, chartConfig);
                     this.postChartCreation(chartId, module);
@@ -387,17 +392,23 @@
         
         toggleFullscreen: function(event) {
             event.preventDefault();
+            console.log('WPBR: Toggle fullscreen triggered');
+            
             const button = $(event.target);
             const container = button.closest('.wpbr-chart-container');
+            console.log('WPBR: Container found:', container.length > 0);
             
             if (container.hasClass('wpbr-chart-fullscreen')) {
+                console.log('WPBR: Exiting fullscreen');
                 this.exitFullscreen(container);
             } else {
+                console.log('WPBR: Entering fullscreen');
                 this.enterFullscreen(container);
             }
         },
         
         enterFullscreen: function(container) {
+            console.log('WPBR: Entering fullscreen for container:', container);
             container.addClass('wpbr-chart-fullscreen');
             $('body').addClass('wpbr-fullscreen-active');
             
